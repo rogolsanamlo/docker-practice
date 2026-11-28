@@ -37,3 +37,11 @@ Stop and remove the container:
 docker stop web
 docker rm web
 ```
+## Redis features
+- /visits/ : page visit counter (INCR)
+- /slow/ : cache with 30s TTL (cache-aside)
+- /limited/ : rate limiter, max 5 requests per minute per IP
+- /score/add/ and /leaderboard/ : leaderboard with Sorted Set
+
+## Run
+docker-compose up --build
